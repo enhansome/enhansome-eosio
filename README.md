@@ -100,7 +100,7 @@ Various software and tools.
 * [cleos](https://developers.eos.io/eosio-cleos/docs)
   * [EOSIO/eos](https://github.com/EOSIO/eos/tree/master/programs/cleos) ⚠️ Archived - Official GitHub (part of EOSIO).
 * [Anchor Wallet](https://greymass.com/en/anchor/)
-  * [greymass/anchor](https://github.com/greymass/anchor) ⭐ 589 | 🐛 246 | 🌐 JavaScript | 📅 2026-10-30 - Official GitHub.
+  * [greymass/anchor](https://github.com/greymass/anchor) ⭐ 588 | 🐛 246 | 🌐 JavaScript | 📅 2026-10-30 - Official GitHub.
 * [Scatter](https://get-scatter.com/)
   * [GetScatter/ScatterDesktop](https://github.com/GetScatter/ScatterDesktop) ⭐ 496 | 🐛 149 | 🌐 JavaScript | 📅 2024-07-22 - Official GitHub.
 * [EOS Toolkit](https://eostoolkit.io/)
@@ -286,7 +286,7 @@ All about development on EOSIO platform.
 ### Other in Developers
 
 * [clsdk](https://github.com/gofractally/Eden/releases?q=clsdk\&expanded=true) ⭐ 51 | 🐛 84 | 🌐 C++ | 📅 2023-09-19 - EOSIO smart contract C++ testing framework including in-contract debugging during wasm execution with VS code.
-* [OracleChain/EOSBenchTool](https://github.com/OracleChain/EOSBenchTool) ⭐ 34 | 🐛 0 | 🌐 C++ | 📅 2018-09-27 - A client side tool for EOS performance testing.
+* [OracleChain/EOSBenchTool](https://github.com/OracleChain/EOSBenchTool) ⭐ 32 | 🐛 0 | 🌐 C++ | 📅 2018-09-27 - A client side tool for EOS performance testing.
 * [cleos-auto-completion](https://github.com/hexlant/cleos-auto-completion) ⭐ 30 | 🐛 0 | 🌐 Shell | 📅 2019-12-15 - Command auto-completion for EOSIO cleos.
 * [breakstring/savemyeosram](https://github.com/breakstring/savemyeosram) ⚠️ Archived - Saving RAM on EOS.
 * [Community Developer Tools](https://developers.eos.io/welcome/latest/community-developer-tools/index) - Official EOSIO "Community Developer Tools" page.
@@ -367,4 +367,4 @@ DApp resources.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
