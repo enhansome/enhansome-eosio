@@ -280,7 +280,7 @@ All about development on EOSIO platform.
 * [Cypherglass WINDSHIELD](https://github.com/cypherglassdotcom/windshield) ⭐ 18 | 🐛 14 | 🌐 Elm | 📅 2018-08-13 - A dashboard tool for monitoring internal Block Producer infrastructure.
 * [eosdetroit/nodesuite](https://github.com/eosdetroit/nodesuite) ⭐ 15 | 🐛 0 | 🌐 Jinja | 📅 2025-11-08 - Nodesuite is a tool to simplify the management and configuration of eosio nodes through the use of Ansible playbooks.
 * [GoogleCloudPlatform/eos-block-producer](https://github.com/GoogleCloudPlatform/eos-block-producer) ⚠️ Archived - Terraform module to create an EOS Block Producer (BP) node on Google Cloud Platform (GCP).
-* [eosdetroit/bp-playbook](https://github.com/eosdetroit/bp-playbook) ⭐ 7 | 🐛 0 | 🌐 Shell | 📅 2018-06-02 - A set of playbooks to make managing EOS.IO nodes easier.
+* [eosdetroit/bp-playbook](https://github.com/eosdetroit/bp-playbook) ⭐ 6 | 🐛 0 | 🌐 Shell | 📅 2018-06-02 - A set of playbooks to make managing EOS.IO nodes easier.
 * [eoseoul/eos-ramcost](https://github.com/eoseoul/eos-ramcost) ⭐ 6 | 🐛 0 | 🌐 C++ | 📅 2022-03-13 - Adjusting supply of a token and connector balance of bancor during final phase of boot.
 
 ### Other in Developers
@@ -367,4 +367,4 @@ DApp resources.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
