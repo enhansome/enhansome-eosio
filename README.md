@@ -265,7 +265,7 @@ All about development on EOSIO platform.
 * [poorman.token](https://github.com/generEOS/poorman.token) ⭐ 43 | 🐛 4 | 🌐 C++ | 📅 2019-06-29 - EOSIO Token with burning and signup (for making the token RAM cheap).
 * [ipfs-eos-demo](https://github.com/wpuricz/ipfs-eos-demo) ⭐ 41 | 🐛 0 | 🌐 JavaScript | 📅 2018-06-20 - Demo saving text and images to ipfs and storing the hash on the EOSIO blockchain.
 * [EOSIO/eosio-java-android-example-app](https://github.com/EOSIO/eosio-java-android-example-app) ⚠️ Archived - Application demonstrating integration with EOSIO-based blockchains using EOSIO SDK for Java.
-* [Eosfinex Custody Smart Contract](https://github.com/bitfinexcom/eosfinex-custody-contract) ⭐ 17 | 🐛 0 | 🌐 C++ | 📅 2021-03-12 - Eosfinex exchange smart contract.
+* [Eosfinex Custody Smart Contract](https://github.com/bitfinexcom/eosfinex-custody-contract) ⚠️ Archived - Eosfinex exchange smart contract.
   * [Bitfinex blog post about eosfinex](https://www.bitfinex.com/posts/616) - Article.
 * [greymass/anchor-link-demo-multipass](https://github.com/greymass/anchor-link-demo-multipass) ⭐ 10 | 🐛 21 | 🌐 JavaScript | 📅 2023-03-04 - Example ReactJS application integrating greymass/anchor-link.
 * [theblockstalk/eosio-contracts](https://github.com/theblockstalk/eosio-contracts) ⭐ 8 | 🐛 4 | 🌐 JavaScript | 📅 2022-12-30 - Example smart contracts, dapps and system contract templates.
@@ -367,4 +367,4 @@ DApp resources.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
